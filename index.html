@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Boxes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            max-width: 600px;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: #4169E1; /* Royal Blue */
+            padding: 40px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            color: white;
+        }
+
+        .box h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .box p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .box.green {
+            background-color: #0B6623; /* Royal Green */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h2>Box One</h2>
+            <p>This is the first box with centered content. It has a royal blue background and all text is centered for a clean, professional look.</p>
+        </div>
+
+        <div class="box">
+            <h2>Box Two</h2>
+            <p>This is the second box with centered content. Both boxes are perfectly aligned and maintain consistent styling throughout.</p>
+        </div>
+
+        <div class="box green">
+            <h2>Box Three</h2>
+            <p>This is the third box featuring a royal green background. It maintains the same centered layout and professional styling as the blue boxes.</p>
+        </div>
+
+        <div class="box green">
+            <h2>Box Four</h2>
+            <p>This is the fourth box, also with a royal green background. All boxes are perfectly centered and aligned on the page.</p>
+        </div>
+    </div>
+</body>
+</html>
